@@ -4,13 +4,13 @@ Short records of choices that came from testing the real system, not from assump
 
 ## 001: The backup writer has admin rights on the backup bucket
 
-**Status:** accepted (chosen by the project owner after testing).
+**Status:** accepted (chosen after testing on the real vault).
 
 **Context.** The original design gave the `backup-writer` identity only read, write, list and
 tagging on the backup bucket, with no bucket administration. Each backup must be uploaded with a
 per-object COMPLIANCE retention date. On SeaweedFS 4.53 (`weed version`: `30GB 4.53 4ab66fb76`),
 uploads carrying retention headers, and `PutObjectRetention` after a plain upload, were refused
-for every narrower permission set we tried.
+for every narrower permission set I tried.
 
 Result of `lab experiments` (run `python -m lab.setup_env --experiments` first to create the
 candidate identities) against the real vault (each set scoped to `lab-backups` unless noted):
