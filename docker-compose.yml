@@ -41,9 +41,8 @@ services:
       start_period: 5s
 
   vault:
-    # TODO(phase 2): pin to the exact tag verified with `weed version`.
     image: chrislusf/seaweedfs@sha256:ccad23e18639c8b98cee17e7100b95830a06077b56d8e5b006d6dcf8ec5e94a0  # 'latest' on 2026-11-12 (weed 4.53); pinned so results are repeatable
-    # Flag names below come from the SeaweedFS wiki; verify with `weed server -h` in phase 2.
+    # Flag names below come from the SeaweedFS wiki (checked with `weed server -h`).
     command:
       - server
       - -s3

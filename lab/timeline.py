@@ -1,7 +1,7 @@
 """``.lab/timeline.json``: the moments the report is computed from (stdlib only).
 
 Keys: attack_start, attack_end, incident_detected, restore_start, restore_verified (UTC ISO
-strings) and max_order_id_at_attack_start (int). Later phases add their keys to the same file.
+strings) and max_order_id_at_attack_start (int). Later steps add their keys to the same file.
 """
 
 from __future__ import annotations
