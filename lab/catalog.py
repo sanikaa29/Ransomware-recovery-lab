@@ -1,4 +1,4 @@
-"""List the backups in the vault, newest first (read-only). Restore reuses this in Phase 6."""
+"""List the backups in the vault, newest first (read-only). Restore reuses this."""
 
 from __future__ import annotations
 

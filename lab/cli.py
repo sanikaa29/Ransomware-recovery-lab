@@ -1,4 +1,4 @@
-"""``lab`` command-line interface. Phase 1 provides ``up`` and ``down``."""
+"""``lab`` command-line interface."""
 
 from __future__ import annotations
 

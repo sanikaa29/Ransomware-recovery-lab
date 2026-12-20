@@ -56,7 +56,7 @@ def render_env(template: str, overrides: dict[str, str]) -> str:
 # Backup writer permissions, each scoped to the backup bucket (see build_s3_config).
 WRITER_ACTIONS = ("Admin", "Read", "Write", "List", "Tagging")
 
-# Candidate writer action sets for `lab experiments`. Phase 2 showed the bucket-scoped set (A)
+# Candidate writer action sets for `lab experiments`. Testing showed the bucket-scoped set (A)
 # cannot upload with Object Lock headers; these find the narrowest set that can.
 CANDIDATES: dict[str, list[str]] = {
     "exp-a-scoped": ["Read:{b}", "Write:{b}", "List:{b}", "Tagging:{b}"],
